@@ -209,6 +209,8 @@ npm run build
 
 ## 📚 Documentation
 
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-3776AB?style=for-the-badge&logo=bookstack&logoColor=white)](https://deepwiki.com/Shriyanshi025/AI-Code-Review-Assistant)
+
 For more information about the project, refer to:
 
 | Document | Description |
